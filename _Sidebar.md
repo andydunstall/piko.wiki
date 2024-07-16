@@ -1,1 +1,2 @@
 - [Home](./)
+- [How Piko Works](./How-Piko-Works)
