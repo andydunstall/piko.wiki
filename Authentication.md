@@ -97,3 +97,12 @@ When adding upstream listeners using `piko agent`, to authenticate the agent you
 ```shell 
 $ piko agent http my-endpoint 3000 --connect.token eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJwaWtvIjp7ImVuZHBvaW50cyI6WyJteS1lbmRwb2ludCJdfX0.I7Vkc2w0-CuEUz-ePRBEFx_-9aCAOH6BN146BZBIxGw
 ```
+
+### Forward
+
+When connecting to Piko using `piko forward`, to authenticate the forward client you must configure `--connect.token`. Such as:
+```shell
+$ piko forward tcp 6000 my-endpoint --connect.token eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJwaWtvIjp7ImVuZHBvaW50cyI6WyJteS1lbmRwb2ludCJdfX0.I7Vkc2w0-CuEUz-ePRBEFx_-9aCAOH6BN146BZBIxGw
+```
+
+Note when using `piko forward` you don't have to authenticate the client that connects to Piko via `piko forward`.
