@@ -1,2 +1,4 @@
 - [Home](./)
 - [How Piko Works](./How-Piko-Works)
+- Configuration
+  - [Authentication](./Authentication)
