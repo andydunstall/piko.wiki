@@ -138,6 +138,59 @@ upstream:
     # Path to the PEM encoded key file.
     key: ""
 
+admin:
+  # The host/port to listen for incoming admin connections.
+  #
+  # If the host is unspecified it defaults to all listeners, such as
+  # '--admin.bind-addr :8002' will listen on '0.0.0.0:8002'.
+  bind_addr: ":8002"
+
+  # Admin listen address to advertise to other nodes in the cluster. This is the
+  # address other nodes will used to forward admin requests.
+  #
+  # Such as if the listen address is ':8002', the advertised address may be
+  # '10.26.104.45:8002' or 'node1.cluster:8002'.
+  #
+  # By default, if the bind address includes an IP to bind to that will be used.
+  # If the bind address does not include an IP (such as ':8002') the nodes
+  # private IP will be used, such as a bind address of ':8002' may have an
+  # advertise address of '10.26.104.14:8002'.
+  advertise_addr: ""
+
+  auth:
+    # Secret key to authenticate HMAC endpoint connection JWTs.
+    hmac_secret_key: ""
+
+    # Public key to authenticate RSA endpoint connection JWTs.
+    rsa_public_key: ""
+
+    # Public key to authenticate ECDSA endpoint connection JWTs.
+    ecdsa_public_key: ""
+
+    # Audience of endpoint connection JWT token to verify.
+    #
+    # If given the JWT 'aud' claim must match the given audience. Otherwise it
+    # is ignored.
+    audience: ""
+
+    # Issuer of endpoint connection JWT token to verify.
+    #
+    # If given the JWT 'iss' claim must match the given issuer. Otherwise it
+    # is ignored.
+    issuer: ""
+
+  tls:
+    # Whether to enable TLS on the listener.
+    #
+    # If enabled must configure the cert and key.
+    enabled: false
+
+    # Path to the PEM encoded certificate file.
+    cert: ""
+
+    # Path to the PEM encoded key file.
+    key: ""
+
 cluster:
   # A unique identifier for the node in the cluster.
   #
@@ -200,59 +253,6 @@ cluster:
     # Depending on your networks MTU you may be able to increase to include more data
     # in each packet.
     max_packet_size: 1400
-
-admin:
-  # The host/port to listen for incoming admin connections.
-  #
-  # If the host is unspecified it defaults to all listeners, such as
-  # '--admin.bind-addr :8002' will listen on '0.0.0.0:8002'.
-  bind_addr: ":8002"
-
-  # Admin listen address to advertise to other nodes in the cluster. This is the
-  # address other nodes will used to forward admin requests.
-  #
-  # Such as if the listen address is ':8002', the advertised address may be
-  # '10.26.104.45:8002' or 'node1.cluster:8002'.
-  #
-  # By default, if the bind address includes an IP to bind to that will be used.
-  # If the bind address does not include an IP (such as ':8002') the nodes
-  # private IP will be used, such as a bind address of ':8002' may have an
-  # advertise address of '10.26.104.14:8002'.
-  advertise_addr: ""
-
-  auth:
-    # Secret key to authenticate HMAC endpoint connection JWTs.
-    hmac_secret_key: ""
-
-    # Public key to authenticate RSA endpoint connection JWTs.
-    rsa_public_key: ""
-
-    # Public key to authenticate ECDSA endpoint connection JWTs.
-    ecdsa_public_key: ""
-
-    # Audience of endpoint connection JWT token to verify.
-    #
-    # If given the JWT 'aud' claim must match the given audience. Otherwise it
-    # is ignored.
-    audience: ""
-
-    # Issuer of endpoint connection JWT token to verify.
-    #
-    # If given the JWT 'iss' claim must match the given issuer. Otherwise it
-    # is ignored.
-    issuer: ""
-
-  tls:
-    # Whether to enable TLS on the listener.
-    #
-    # If enabled must configure the cert and key.
-    enabled: false
-
-    # Path to the PEM encoded certificate file.
-    cert: ""
-
-    # Path to the PEM encoded key file.
-    key: ""
 
 log:
     # Minimum log level to output.
