@@ -1,4 +1,6 @@
 - [Home](./)
 - [How Piko Works](./How-Piko-Works)
+- Tutorials
+  - [Install](./Install)
 - Configuration
   - [Authentication](./Authentication)
