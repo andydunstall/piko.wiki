@@ -18,4 +18,4 @@ Welcome to the Piko wiki! This wiki provides details on the Piko architecture, c
   - [Configuration](./Server-Configuration)
     - [Authentication](./Authentication)
 
-To get started, read [How Piko Works](./How-Piko-Works) followed by [Getting Started](./Getting-Started).
+To get started, read [What Is Piko?](./What-Is-Piko%3F) and [How Piko Works](./How-Piko-Works), followed by [Getting Started](./Getting-Started).
