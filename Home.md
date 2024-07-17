@@ -14,7 +14,7 @@ Welcome to the Piko wiki! This wiki provides details on the Piko architecture, c
 - Tutorials
   - [Install](./Install)
   - [TCP Forwarding](./Tutorial:-TCP-Forwarding)
-- Server
+- [Server](./Server)
   - [Configuration](./Server-Configuration)
     - [Authentication](./Authentication)
 
