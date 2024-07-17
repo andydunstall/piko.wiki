@@ -1,5 +1,3 @@
-# TCP Forwarding
-
 This tutorial shows you how to use Piko to forward TCP traffic to upstream
 listeners.
 
