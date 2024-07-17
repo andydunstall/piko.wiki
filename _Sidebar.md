@@ -5,5 +5,6 @@
 - Tutorials
   - [Install](./Install)
   - [TCP Forwarding](./Tutorial:-TCP-Forwarding)
-- Configuration
-  - [Authentication](./Authentication)
+- Server
+  - Configuration
+    - [Authentication](./Authentication)
