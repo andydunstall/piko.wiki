@@ -1,7 +1,7 @@
 - [Home](./)
 - [How Piko Works](./How-Piko-Works)
+- [Getting Started](./Getting-Started)
 - Tutorials
-  - [Getting Started](./Getting-Started)
   - [Install](./Install)
   - [TCP Forwarding](./Tutorial:-TCP-Forwarding)
 - Configuration
