@@ -2,6 +2,6 @@
 - [How Piko Works](./How-Piko-Works)
 - Tutorials
   - [Install](./Install)
-  - [TCP Forwarding](./Tutorial-TCP-Forwarding)
+  - [TCP Forwarding](./Tutorial:-TCP-Forwarding)
 - Configuration
   - [Authentication](./Authentication)
