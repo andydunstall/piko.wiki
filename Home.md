@@ -6,7 +6,14 @@
 
 > :warning: This Wiki is in progress...
 
-Welcome to the Piko wiki! This wiki provides details on the Piko architecture, configuration, and examples of how to get started:
+Welcome to the Piko wiki! This wiki provides details on the Piko architecture, configuration, and examples of how to get started.
+
+To begin using Piko, start by reading [What Is Piko?](./What-Is-Piko%3F) and [How Piko Works](./How-Piko-Works), followed by [Getting Started](./Getting-Started).
+
+If you have any questions or issues, please either start a discussion on [GitHub Discussions](https://github.com/andydunstall/piko/discussions) or open an [issue](https://github.com/andydunstall/piko/issues).
+
+## Contents
+
 - [Home](./)
 - [What Is Piko?](./What-Is-Piko%3F)
 - [How Piko Works](./How-Piko-Works)
@@ -24,6 +31,3 @@ Welcome to the Piko wiki! This wiki provides details on the Piko architecture, c
 - [Forward](./Forward)
 - [Go SDK](./Go-SDK)
 
-To begin using Piko, start by reading [What Is Piko?](./What-Is-Piko%3F) and [How Piko Works](./How-Piko-Works), followed by [Getting Started](./Getting-Started).
-
-If you have any questions or issues, please either start a discussion on [GitHub Discussions](https://github.com/andydunstall/piko/discussions) or open an [issue](https://github.com/andydunstall/piko/issues).
