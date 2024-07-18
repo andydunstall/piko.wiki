@@ -17,5 +17,8 @@ Welcome to the Piko wiki! This wiki provides details on the Piko architecture, c
 - [Server](./Server)
   - [Configuration](./Server-Configuration)
     - [Authentication](./Authentication)
+- [Agent](./Agent)
+- [Forward](./Forward)
+- [Go SDK](./Go-SDK)
 
 To begin using Piko, start by reading [What Is Piko?](./What-Is-Piko%3F) and [How Piko Works](./How-Piko-Works), followed by [Getting Started](./Getting-Started).
