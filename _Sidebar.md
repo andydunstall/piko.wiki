@@ -8,3 +8,6 @@
 - [Server](./Server)
   - [Configuration](./Server-Configuration)
     - [Authentication](./Authentication)
+- [Agent](./Agent)
+- [Forward](./Forward)
+- [Go SDK](./Go-SDK)
