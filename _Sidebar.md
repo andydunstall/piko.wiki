@@ -8,6 +8,9 @@
 - [Server](./Server)
   - [Configuration](./Server-Configuration)
     - [Authentication](./Authentication)
+  - Manage
+    - [Observability](./Server-Observability)
+    - [Kubernetes](./Server-Kubernetes)
 - [Agent](./Agent)
 - [Forward](./Forward)
 - [Go SDK](./Go-SDK)
