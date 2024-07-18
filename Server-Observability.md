@@ -30,7 +30,7 @@ list. Such as `proxy` will match `proxy` but not `proxy.access`.
 The Piko server exposes Prometheus on the admin port at `/metrics`.
 
 Piko also includes a number of Grafana dashboards at
-[monitoring/dashboards](/andydunstall/piko/monitoring/dashboards).
+[monitoring/dashboards](https://github.com/andydunstall/piko/tree/main/monitoring/dashboards).
 
 ## Status
 Piko includes a status CLI to inspect a Piko server. Servers register endpoints
