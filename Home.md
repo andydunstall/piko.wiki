@@ -17,6 +17,9 @@ Welcome to the Piko wiki! This wiki provides details on the Piko architecture, c
 - [Server](./Server)
   - [Configuration](./Server-Configuration)
     - [Authentication](./Authentication)
+  - Manage
+    - [Observability](./Server-Observability)
+    - [Kubernetes](./Server-Kubernetes)
 - [Agent](./Agent)
 - [Forward](./Forward)
 - [Go SDK](./Go-SDK)
