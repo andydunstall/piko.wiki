@@ -1,7 +1,7 @@
 The Piko agent is a lightweight proxy that runs alongside your upstream
 services. It connects to the Piko server and listens for traffic on the
 configured endpoints, then forwards incoming requests to your services.
-See [How Piko Works](../how-piko-works.md) for details.
+See [How Piko Works](./How-Piko-Works) for details.
 
 Such as `piko agent http my-endpoint 3000` will listen for traffic
 from Piko on endpoint `my-endpoint` and forward to your service at
@@ -105,4 +105,4 @@ use `--connect.tls.root-cas`.
 ### Authentication
 
 To authenticate the agent, include a JWT in `connect.token`. See
-[Server](../server/server.md) for details on JWT authentication with Piko.
+[Server](./Server) for details on JWT authentication with Piko.
