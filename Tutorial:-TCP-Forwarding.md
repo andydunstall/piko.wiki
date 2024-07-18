@@ -2,8 +2,8 @@ This tutorial shows you how to use Piko to forward TCP traffic to upstream
 listeners.
 
 Piko supports proxying TCP traffic, though unlike HTTP it requires using either
-[Piko forward](../forward/forward.md) or the
-[Go SDK](../sdk/go-sdk.md) to map the desired local TCP port to the target
+[Piko forward](./Forward) or the
+[Go SDK](./Go-SDK) to map the desired local TCP port to the target
 endpoint (as there's no way to identify the target endpoint using raw TCP).
 
 As an example, this runs an upstream Redis server then connects to it via
@@ -11,17 +11,17 @@ Piko.
 
 ### Prerequisites
 
-* [Install Piko](./install.md)
+* [Install Piko](./Install)
 * [Install Redis](https://redis.io/docs/latest/operate/oss_and_stack/install/install-redis/)
 
 ## Piko Server
 
-Start a [Piko server](../server/server.md) node:
+Start a [Piko server](./Server) node:
 ```bash
 $ piko server
 ```
 
-See the server [documentation](../server/server.md) for details.
+See the server [documentation](./Server) for details.
 
 ## Redis Upstream
 
@@ -32,7 +32,7 @@ $ redis-server
 
 This will listen for connections on port `6379` by default.
 
-Next run the [Piko agent](../agent/agent.md) alongside the server to register a
+Next run the [Piko agent](./Agent) alongside the server to register a
 Piko endpoint, `my-redis-endpoint`, and forward incoming TCP connections to
 port `6379`:
 ```bash
@@ -45,7 +45,7 @@ can open an outbound connection to the Piko server. Such as they could be
 running behind a firewall or NAT blocking all incoming traffic.
 
 Instead of using the Piko agent, you could also use the
-[Go SDK](../sdk/go-sdk.md):
+[Go SDK](./Go-SDK):
 ```go
 upstream := &piko.Upstream{
 	// options...
@@ -68,7 +68,7 @@ if err := forwarder.Wait(); err != nil {
 ## Connect
 
 Finally you can open a TCP connection to the endpoint `my-redis-endpoint` using
-[Piko forward](../forward/forward.md).
+[Piko forward](./Forward).
 
 `piko forward` listens on a local TCP port and forwards connections to the
 configured endpoint. Run `piko forward` to listen on port `7000` and forward to
