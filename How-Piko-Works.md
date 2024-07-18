@@ -1,6 +1,6 @@
 This document provides an overview of how Piko works.
 
-The [Piko server](https://github.com/andydunstall/piko/server/server.md) is a reverse proxy that forwards
+The [Piko server](./Server) is a reverse proxy that forwards
 connections to upstream listeners. Unlike a traditional reverse proxy, Piko
 never opens a connection directly to your upstream. Instead upstreams listeners
 open outbound-only connections to the server and listen on a particular
@@ -10,8 +10,8 @@ outbound connection to the server.
 This means upstreams can run anywhere without requiring a public route, as long
 as they can open a connection to the Piko server.
 
-You can create an upstream listener using the [Piko agent](https://github.com/andydunstall/piko/agent/agent.md)
-or the [Go SDK](https://github.com/andydunstall/piko/sdk/go-sdk.md).
+You can create an upstream listener using the [Piko agent](./Agent)
+or the [Go SDK](./Go-SDK).
 
 ## Upstream
 
