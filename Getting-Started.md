@@ -65,7 +65,7 @@ metrics. You can open Grafana at `http://localhost:3000`.
 
 ## Agent
 
-The [Piko agent](./agent/agent.md) is a lightweight proxy that runs alongside
+The [Piko agent](./Agent) is a lightweight proxy that runs alongside
 your upstream services. It connects to the Piko server and registers endpoints,
 then forwards incoming requests to your services.
 
