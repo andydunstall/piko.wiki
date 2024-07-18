@@ -130,5 +130,5 @@ to Piko.
 
 ## Helm
 
-Piko includes a simple helm chart at [operations/helm](../../operations/helm).
+Piko includes a simple helm chart at [operations/helm](https://github.com/andydunstall/piko/tree/main/operations/helm).
 This chart creates a headless service and StatefulSet as described above.
