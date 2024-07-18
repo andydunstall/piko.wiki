@@ -26,7 +26,7 @@ upstream services must be discoverable and have an exposed port that's
 accessible from the proxy.
 
 Whereas with Piko, your upstreams open outbound-only connections to the
-[Piko server](https://github.com/andydunstall/piko/docs/server/server.md) and specify what endpoint they are
+[Piko server](./Server) and specify what endpoint they are
 listening on. Piko then forwards incoming traffic to the correct upstream via
 its outbound connection.
 
@@ -44,7 +44,7 @@ No static configuration is required to configure endpoints, upstreams can
 listen on any endpoint they choose.
 
 You can open an upstream listener using the
-[Piko agent](https://github.com/andydunstall/piko/docs/agent/agent.md), which supports both HTTP and TCP
+[Piko agent](./Agent), which supports both HTTP and TCP
 upstreams. Such as to listen on endpoint `my-endpoint` and forward traffic to
 `localhost:3000`:
 ```
@@ -55,7 +55,7 @@ $ piko agent http my-endpoint 3000
 $ piko agent tcp my-endpoint 3000
 ```
 
-You can also use the [Go SDK](https://github.com/andydunstall/piko/docs/sdk/go-sdk.md) to listen directly from
+You can also use the [Go SDK](./Go-SDK) to listen directly from
 your application using a standard `net.Listener`.
 
 <p align="center">
@@ -81,12 +81,12 @@ can send requests to endpoint `foo` using header `x-piko-endpoint: foo`.
 ### TCP
 
 Piko supports proxying TCP traffic, though unlike HTTP it requires using either
-[Piko forward](https://github.com/andydunstall/piko/docs/forward/forward.md) or the
-[Go SDK](https://github.com/andydunstall/piko/docs/sdk/go-sdk.md) to map the desired local TCP port to the target
+[Piko forward](./Forward) or the
+[Go SDK](./Go-SDK) to map the desired local TCP port to the target
 endpoint (as there's no way to identify the target endpoint using raw TCP).
 
-[Piko forward](https://github.com/andydunstall/piko/docs/forward/forward.md) is basically the opposite of
-[Piko agent](https://github.com/andydunstall/piko/docs/agent/agent.md). Instead of listening on an endpoint and
+[Piko forward](./Forward) is basically the opposite of
+[Piko agent](./Agent). Instead of listening on an endpoint and
 forwarding to a local port on the upstream, Piko forward runs on the client and
 listens on a TCP port then forwards connections to the configured upstream
 endpoint.
@@ -97,7 +97,7 @@ Such as to listen on port `3000` and forward connections to endpoint
 piko forward 3000 my-endpoint
 ```
 
-You can also use the [Go SDK](https://github.com/andydunstall/piko/docs/sdk/go-sdk.md) to open a `net.Conn` that's
+You can also use the [Go SDK](./Go-SDK) to open a `net.Conn` that's
 connected to the configured endpoint.
 
 ## Design Goals
@@ -115,7 +115,7 @@ forwards the traffic to the upstream via its outbound-only connection to the
 server. If node N fails or is deprovisioned, the upstream listener will
 reconnect to another node and the cluster propagates the new routing
 information to the other nodes in the cluster. See
-[How Piko Works](https://github.com/andydunstall/piko/docs/how-piko-works.md) for details.
+[How Piko Works](./How-Piko-Works) for details.
 
 Piko also has a Prometheus endpoint, access logging, and status API so you can
 monitor your deployment and debug issues. See observability for details.
@@ -130,4 +130,4 @@ Upstream services and downstream clients may connect to any node in the cluster
 via the load balancer, then the cluster manages routing traffic to the
 appropriate upstream.
 
-See [Kubernetes](https://github.com/andydunstall/piko/docs/server/kubernetes.md) for details.
+See [Kubernetes](./Server-Kubernetes) for details.
