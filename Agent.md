@@ -70,11 +70,16 @@ connect:
     # Defaults to using the host root CAs.
     root_cas: ""
 
-server:
-  The host/port to bind the server to.
+server:           
+  # Whether to enable the agent metrics server.
+  #
+  # Disabled by default.
+  enabled: false
 
-  If the host is unspecified it defaults to all listeners, such as
-  '--server.bind-addr :5000' will listen on '0.0.0.0:5000'.
+  # The host/port to bind the server to.
+  #
+  # If the host is unspecified it defaults to all listeners, such as
+  # '--server.bind-addr :5000' will listen on '0.0.0.0:5000'.
   bind_addr: ":5000"
 
 log:
