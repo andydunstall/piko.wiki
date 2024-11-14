@@ -45,6 +45,8 @@ listeners:
   - endpoint_id: my-endpoint
     # Address of the upstream, which may be a port, host and port, or URL.
     addr: localhost:3000
+    # Protocol to listen on. Supports "http" and "tcp", defaults to "http".
+    protocol: http
     # Whether to log all incoming HTTP requests as 'info'.
     access_log: true
     # Timeout forwarding incoming HTTP requests to the upstream.
