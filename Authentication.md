@@ -86,12 +86,14 @@ $ piko server --config.path ./server.yaml
 
 ### HTTP
 
-HTTP clients connecting to the proxy port must then include an `Authorization: Bearer <token>`, replacing the token with one of the JWT's created above, such as:
+HTTP clients connecting to the proxy port must then include either `Authorization: Bearer <token>` or `x-piko-authorization: Bearer <token>`, replacing the token with one of the JWT's created above, such as:
 ```shell
 $ curl http://localhost:8000 \
     -H "Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJwaWtvIjp7ImVuZHBvaW50cyI6WyJteS1lbmRwb2ludCJdfX0.I7Vkc2w0-CuEUz-ePRBEFx_-9aCAOH6BN146BZBIxGw" \
     -H "x-piko-endpoint: my-endpoint"
 ```
+
+Note Piko supports both `Authorization` and `x-piko-authorization`, since `Authorization` may conflict with your upstream services `Authorization`. Therefore if both are given `x-piko-authorization` takes precedence.
 
 ### Agent
 
