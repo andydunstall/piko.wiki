@@ -51,6 +51,21 @@ listeners:
     access_log: true
     # Timeout forwarding incoming HTTP requests to the upstream.
     timeout: 15s
+    # TLS configures the client TLS config when connecting to the upstream
+    # service.
+    #
+    # Note the client can only use TLS when connecting to the upstream with
+    # HTTPS.
+    tls:
+      # A path to a certificate PEM file containing root certificate authorities to
+      # validate the TLS connection to the upstream service.
+      #
+      # Defaults to using the host root CAs.
+      root_cas: ""
+
+      # Configures the agent to accept any certificate presented by the server and any
+      # host name in that certificate.
+      insecure_skip_verify: false
 
 connect:
   # The Piko server URL to connect to. Note this must be configured to use the
@@ -66,11 +81,15 @@ connect:
   timeout: 30s
 
   tls:
-    # A path to a certificate PEM file containing root certificiate authorities to
+    # A path to a certificate PEM file containing root certificate authorities to
     # validate the TLS connection to the Piko server.
     #
     # Defaults to using the host root CAs.
     root_cas: ""
+
+    # Configures the agent to accept any certificate presented by the server and any
+    # host name in that certificate.
+    insecure_skip_verify: false
 
 server:           
   # Whether to enable the agent metrics server.
