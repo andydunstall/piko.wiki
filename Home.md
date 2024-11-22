@@ -4,8 +4,6 @@
 
 ---
 
-> :warning: This Wiki is in progress...
-
 Welcome to the Piko wiki! This wiki provides details on the Piko architecture, configuration, and examples of how to get started.
 
 To begin using Piko, start by reading [What Is Piko?](./What-Is-Piko%3F) and [How Piko Works](./How-Piko-Works), followed by [Getting Started](./Getting-Started).
