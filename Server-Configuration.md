@@ -126,6 +126,36 @@ upstream:
     # is ignored.
     issuer: ""
 
+  rebalance:
+    # Threshold is the threshold indicating when to rebalance.                                                                          
+    #
+    # Each node will rebalance if its number of local connections exceeds                                                               
+    # the cluster average by the given threshold.                                                                                       
+    #
+    # Such as if the threshold is 0.2, the node will rebalance if it has                                                                
+    # over 20% more connections than the cluster average.                                                                               
+    #
+    # Set the threshold to 0 to disable rebalancing.    
+    threshold: 0.0
+
+    # ShedRate is the percent of connections to drop every second when                                                                  
+    # rebalancing (0-1).                                                                                                                
+    # 
+    # Such as if 0.005, the node will drop 0.5% of connections per second until                                                         
+    # it is balanced.                                                                                                                   
+    #
+    # Note the rate is taken as a percent of the average number of connections                                                          
+    # per node in the cluster, rather than the number of connections on the                                                             
+    # local node. This ensures all nodes shed at the same rate.          
+    shed_rate: 0.005
+
+    # MinConns is the minimum number of local connections the node must have                                                            
+    # before considering rebalancing.                                                                                                   
+    #
+    # This prevents excess rebalancing when the number of connections is                                                                
+    # too small to matter.              
+    min_conns: 50
+
   tls:
     # Whether to enable TLS on the listener.
     #
