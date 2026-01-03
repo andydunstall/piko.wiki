@@ -20,7 +20,7 @@ Which will build the Piko binary at `bin/piko` and Docker image `piko:latest`.
 
 Next start the Piko cluster:
 ```shell
-cd docs/demo
+cd demo
 docker compose up
 ```
 
